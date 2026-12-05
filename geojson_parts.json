@@ -1,0 +1,209 @@
+{
+ "max_bytes": 47185920,
+ "files": {
+  "cumulative_snapshots/cumulative_20261201_central.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261201_central.part01.geojson",
+    "sha1": "513a0b95e60a"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261201_central.part02.geojson",
+    "sha1": "a49fd9c6e6a3"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261201_central_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261201_central_west.part01.geojson",
+    "sha1": "498f5993ded3"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261201_central_west.part02.geojson",
+    "sha1": "bbf6992bff14"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261201_central_west.part03.geojson",
+    "sha1": "c8a5e7779b1a"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261201_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261201_west.part01.geojson",
+    "sha1": "afc50f726a6b"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261201_west.part02.geojson",
+    "sha1": "2dd546846b2c"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261202_central.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261202_central.part01.geojson",
+    "sha1": "66a2448d0612"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261202_central.part02.geojson",
+    "sha1": "4f147e1dcefa"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261202_central_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261202_central_west.part01.geojson",
+    "sha1": "ca1485eb549c"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261202_central_west.part02.geojson",
+    "sha1": "12fb2bbf4583"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261202_central_west.part03.geojson",
+    "sha1": "25bdc07f1cc4"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261202_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261202_west.part01.geojson",
+    "sha1": "993a4c75265f"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261202_west.part02.geojson",
+    "sha1": "ce006c66eacf"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261203_central.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261203_central.part01.geojson",
+    "sha1": "9d9d911ee1bb"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261203_central.part02.geojson",
+    "sha1": "076c8efc50c0"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261203_central_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261203_central_west.part01.geojson",
+    "sha1": "2f92568862b3"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261203_central_west.part02.geojson",
+    "sha1": "00395621f6d3"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261203_central_west.part03.geojson",
+    "sha1": "3b2467d7e82a"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261203_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261203_west.part01.geojson",
+    "sha1": "473790696ce7"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261203_west.part02.geojson",
+    "sha1": "7fffd2862e77"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261204_central.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261204_central.part01.geojson",
+    "sha1": "c76cf00b9dfb"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261204_central.part02.geojson",
+    "sha1": "f4ea353fcbe5"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261204_central_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261204_central_west.part01.geojson",
+    "sha1": "31aeddc5b349"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261204_central_west.part02.geojson",
+    "sha1": "70d14a9523c5"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261204_central_west.part03.geojson",
+    "sha1": "4eeef8126904"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261204_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261204_west.part01.geojson",
+    "sha1": "963a3c1e9a10"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261204_west.part02.geojson",
+    "sha1": "4a4cc5a374e7"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261205_central.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261205_central.part01.geojson",
+    "sha1": "f8fb5beea7ad"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261205_central.part02.geojson",
+    "sha1": "5e7d3c737e36"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261205_central_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261205_central_west.part01.geojson",
+    "sha1": "773bad015383"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261205_central_west.part02.geojson",
+    "sha1": "8280e1ddcdd6"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261205_central_west.part03.geojson",
+    "sha1": "51f2f01f2a89"
+   }
+  ],
+  "cumulative_snapshots/cumulative_20261205_west.geojson": [
+   {
+    "path": "cumulative_snapshots/cumulative_20261205_west.part01.geojson",
+    "sha1": "177f67a99ea0"
+   },
+   {
+    "path": "cumulative_snapshots/cumulative_20261205_west.part02.geojson",
+    "sha1": "bc791dc54afa"
+   }
+  ],
+  "total/total_exposure_central.geojson": [
+   {
+    "path": "total/total_exposure_central.part01.geojson",
+    "sha1": "f42e187065e2"
+   },
+   {
+    "path": "total/total_exposure_central.part02.geojson",
+    "sha1": "4c396cec3cf0"
+   }
+  ],
+  "total/total_exposure_central_west.geojson": [
+   {
+    "path": "total/total_exposure_central_west.part01.geojson",
+    "sha1": "bbd309b6f5c3"
+   },
+   {
+    "path": "total/total_exposure_central_west.part02.geojson",
+    "sha1": "40d90846d7e7"
+   },
+   {
+    "path": "total/total_exposure_central_west.part03.geojson",
+    "sha1": "912cceecebaa"
+   }
+  ],
+  "total/total_exposure_west.geojson": [
+   {
+    "path": "total/total_exposure_west.part01.geojson",
+    "sha1": "840a1d255ecd"
+   },
+   {
+    "path": "total/total_exposure_west.part02.geojson",
+    "sha1": "df40a1e132f0"
+   }
+  ]
+ }
+}
