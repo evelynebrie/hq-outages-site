@@ -1,0 +1,70 @@
+=================================================================
+HQ OUTAGES - CUMULATIVE ANALYSIS REPORT
+=================================================================
+
+Generated: 2026-12-19 20:03:13
+
+OVERALL STATISTICS
+-----------------------------------------------------------------
+Total hexagons affected: 156,179
+Total occurrence count: 11,115,205
+Maximum occurrences (single hex): 1621
+Mean occurrences per hex: 71.2
+Median occurrences per hex: 44
+
+Date range: 2026-01-01 00:42:56 to 2026-12-19 14:46:48
+
+OCCURRENCE DISTRIBUTION
+-----------------------------------------------------------------
+         1 occurrences:   4609 hexagons (  3.0%)
+         2 occurrences:   2834 hexagons (  1.8%)
+       3-5 occurrences:   7445 hexagons (  4.8%)
+      6-10 occurrences:  11182 hexagons (  7.2%)
+     11-20 occurrences:  18721 hexagons ( 12.0%)
+     21-40 occurrences:  28718 hexagons ( 18.4%)
+     41-60 occurrences:  21106 hexagons ( 13.5%)
+     61-80 occurrences:  15197 hexagons (  9.7%)
+       81+ occurrences:  46367 hexagons ( 29.7%)
+
+TOP 10 MOST AFFECTED HEXAGONS
+-----------------------------------------------------------------
+Hex ID     Occurrences          Days              Location
+570259            1621            71   45.58499,  -73.61026
+477480            1311            31   45.85770,  -74.58248
+569038            1302            76   45.58514,  -73.62307
+575750            1177            70   45.52972,  -73.55399
+476259            1059            27   45.85775,  -74.59536
+574529            1039            66   45.52988,  -73.56679
+297817            1030            25   52.61588,  -76.69992
+298428            1029            25   52.62377,  -76.69284
+299038            1029            25   52.61609,  -76.68515
+299039            1029            25   52.63166,  -76.68575
+
+RECENT DAILY ACTIVITY (Last 7 Days)
+-----------------------------------------------------------------
+2026-12-13: 897 hexagons affected, 9914 occurrences
+2026-12-14: 2110 hexagons affected, 12904 occurrences
+2026-12-15: 4002 hexagons affected, 24570 occurrences
+2026-12-16: 6735 hexagons affected, 72936 occurrences
+2026-12-17: 3838 hexagons affected, 67284 occurrences
+2026-12-18: 1236 hexagons affected, 5637 occurrences
+2026-12-19: 2077 hexagons affected, 14080 occurrences
+
+MONTHLY SUMMARY
+-----------------------------------------------------------------
+2026-01: 29360 hexagons, 472241 occurrences, 1.4 avg days affected
+2026-02: 26954 hexagons, 312177 occurrences, 1.2 avg days affected
+2026-03: 72088 hexagons, 2197921 occurrences, 1.7 avg days affected
+2026-04: 48017 hexagons, 639026 occurrences, 1.4 avg days affected
+2026-05: 58641 hexagons, 1492683 occurrences, 1.6 avg days affected
+2026-06: 65894 hexagons, 1021290 occurrences, 1.6 avg days affected
+2026-07: 72608 hexagons, 1311381 occurrences, 1.6 avg days affected
+2026-08: 49639 hexagons, 624249 occurrences, 1.3 avg days affected
+2026-09: 45671 hexagons, 751717 occurrences, 1.5 avg days affected
+2026-10: 45859 hexagons, 743532 occurrences, 1.4 avg days affected
+2026-11: 47489 hexagons, 591120 occurrences, 1.4 avg days affected
+2026-12: 47577 hexagons, 962318 occurrences, 1.6 avg days affected
+
+=================================================================
+End of Report
+=================================================================
